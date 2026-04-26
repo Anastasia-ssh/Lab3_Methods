@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Task8_MainArgs": {
+      "commandName": "Project",
+      "commandLineArgs": "5 +"
+    }
+  }
+}

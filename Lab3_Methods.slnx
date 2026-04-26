@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Task1_BasicMethods/Task1_BasicMethods.csproj" />
+  <Project Path="Task2_GuardClauses/Task2_GuardClauses.csproj" />
+  <Project Path="Task3_RefOut/Task3_RefOut.csproj" />
+  <Project Path="Task4_Tuples/Task4_Tuples.csproj" />
+  <Project Path="Task5_Overloading/Task5_Overloading.csproj" />
+  <Project Path="Task6_OptionalParams/Task6_OptionalParams.csproj" />
+  <Project Path="Task7_Recursion/Task7_Recursion.csproj" />
+  <Project Path="Task8_MainArgs/Task8_MainArgs.csproj" />
+  <Project Path="Task8_ProgramKeys/Task8_ProgramKeys.csproj" Id="11eca9f6-260c-4c34-a233-e32422aa6da0" />
+  <Project Path="TaskFinal_UniversalParser/TaskFinal_UniversalParser.csproj" />
+</Solution>

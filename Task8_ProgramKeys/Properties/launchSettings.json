@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Task8_ProgramKeys": {
+      "commandName": "Project",
+      "commandLineArgs": "--name Иван --age 25 --city Москва"
+    }
+  }
+}

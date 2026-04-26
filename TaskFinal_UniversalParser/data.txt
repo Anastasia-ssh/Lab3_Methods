@@ -1,0 +1,6 @@
+Иван,25,ivan@mail.ru,Москва
+Петр,16,petr@mail.ru,СПб
+Анна,30,anna.ru,Казань
+,,bad@mail.ru,Сочи
+Сергей,-5,serg@mail.ru,Омск
+Мария,22,maria@mail.ru,Томск
